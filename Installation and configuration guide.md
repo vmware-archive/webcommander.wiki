@@ -74,7 +74,7 @@ The content of the page will be updated from time to time.
 
 # Add a new script in WebCommander
 * Put the Powershell script under C:\WebCommander\Powershell or its sub folders. 
-* Edit C:\WebCommander\www\webcmd.xml by adding the following codes:
+* Edit C:\WebCommander\powershell\_def.xml by adding the following codes:
 ** Command name must be unique.
 ** Script path is calculated from C:\WebCommander\Powershell\. If the file is located at C:\WebCommander\Powershell\myFolder\myScript.ps1, just input "myFolder\myScript". Don't include ".ps1".
 ** All parameters of the script must be defined.
