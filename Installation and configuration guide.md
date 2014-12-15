@@ -81,7 +81,7 @@ The content of the page will be updated from time to time.
 # Configure Advanced Logging on IIS
 * Download and install Advanced Logging Extension for IIS from <http://www.microsoft.com/en-us/download/confirmation.aspx?id=7211>
 
-![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Advanced_Logging.png)
+![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/Download_IIS_Advanced_Logging.png)
 
 * Open IIS Manager, select WebCommander site and double click Advanced Logging.
 
