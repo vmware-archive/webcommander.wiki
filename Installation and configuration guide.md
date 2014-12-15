@@ -30,7 +30,7 @@ The content of the page will be updated from time to time.
 * Download PHP installer from <http://php.iis.net>
 * Run the installer with default options.
  
-# Install PowerCLI ==
+# Install PowerCLI
 * Download the latest released version of PowerCLI from <https://www.vmware.com/support/developer/PowerCLI/index.html>
 * Run the installer to install all components
 * If the installer requires dotNet 3.5, add it to the server by following <http://www.azurecurve.co.uk/2013/06/offline-install-of-dotnet-3-5-on-windows-server-2012/> and then re-run the installer.
