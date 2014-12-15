@@ -53,7 +53,7 @@ The content of the page will be updated from time to time.
 * Download WebCommander package from <https://github.com/vmware/webcommander/archive/master.zip>
 * WebCommander will be added into Github as well. Once done, I'll update this wiki page.
 * Extract the package to C:\WebCommander with 7-zip. Please note that Windows may block Powershell scripts from running if the package is extracted with Windows Explorer. To solve this problem, either to unblock those scripts or set execution policy to bypass.
-
+![Unblock Powershell Script](https://github.com/vmware/webcommander/blob/master/www/images/wiki/Unblock_Powershell_Script.png)
 * Open IIS Manager, delete or disable the default website.
 * Add a new website for WebCommander as illustrated
 
