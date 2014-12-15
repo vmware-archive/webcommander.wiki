@@ -59,20 +59,45 @@ The content of the page will be updated from time to time.
 * Open IIS Manager, delete or disable the default website.
 * Add a new website for WebCommander as illustrated
 
+![Add webcommander website](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Add_Website.png)
+
 * If no authentication is required, make sure to configure "connect as administrator". Otherwise keep the setting as "pass-through authentication"
 
 # Configure Windows Authentication on IIS
 * Make sure Windows Authentication has been installed with IIS.
+
+![Add server role](https://github.com/vmware/webcommander/blob/master/www/images/wiki/Add_Role_IIS_Security_Windows_Authentication.png)
+
 * Open IIS Manager, select WebCommander site and double click Authetication.
+
+![Windows Authentication](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Windows_Authentication1.png)
+
 * Enable Windows Authentication, and disable the others.
+
+![Windows Authentication](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Windows_Authentication2.png)
+
 * With Windows Authentication, the only way to log out an authenticated session is to completely close the browser.
 
 # Configure Advanced Logging on IIS
 * Download and install Advanced Logging Extension for IIS from <http://www.microsoft.com/en-us/download/confirmation.aspx?id=7211>
+
+![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Advanced_Logging.png)
+
 * Open IIS Manager, select WebCommander site and double click Advanced Logging.
+
+![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Advanced_Logging1.png)
+
 * Disable the default log.
+
+![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Advanced_Logging2.png)
+
 * Add 3 logging fields as illustrated.
+
+![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Advanced_Logging_Add_Field.png)
+
 * Add a log definition as illustrated.
+
+![IIS advanced logging](https://github.com/vmware/webcommander/blob/master/www/images/wiki/IIS_Advanced_Logging_Add_Definition.png)
 
 # Add a new script in WebCommander
 * Put the Powershell script under C:\WebCommander\Powershell or its sub folders. 
