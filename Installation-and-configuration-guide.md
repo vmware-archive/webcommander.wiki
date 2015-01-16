@@ -112,24 +112,24 @@ The content of the page will be updated from time to time.
 *** File which is used to upload a file
 *** Option which is selectable from a drop down list
 *** SelectText which is similar to Option but all inputting a custom value 
-
-`<command name="myCommand" description="my command description" developer="developer email alias">
+```
+<command name="myCommand" description="my command description" developer="developer email alias">
     <script>myScriptPath</script>
     <parameters>
         <parameter optional="0" name="parameter1" description="description1" />
         <parameter optional="0" name="parameter2" description="description2" />			
         ...
     </parameters>	
-</command>`
-
+</command>
+```
 * The following codes must be added in myScript.ps1 after param section. This is because webcmd.php encodes parameters to handle special characters. 
-
-`foreach ($paramKey in $psboundparameters.keys) {
+```
+foreach ($paramKey in $psboundparameters.keys) {
 	$oldValue = $psboundparameters.item($paramKey)
 	$newValue = [system.web.httputility]::urldecode("$oldValue")
 	set-variable -name $paramKey -value $newValue
-}`
-
+}
+```
 
 # Remove a script
 * Remove or rename the Powershell script
