@@ -11,10 +11,10 @@ To solve this problem, workflow templates (in form of JSON files) could now be s
 5. Export the workflow content and save it as a JSON file.
 6. Edit the JSON file by removing the first line with the code below:
 
-    [{
+    `[{
         "synopsis": "Replace this with the text to display on the index page",`
         "functionality": "Replace this with tags (separated by comma) so that it could be filtered",`
         "description": "Replace this with a workflow desciption"`
     },
-    {
+    {`
 
