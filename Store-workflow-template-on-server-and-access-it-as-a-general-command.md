@@ -14,7 +14,12 @@ To solve this problem, workflow templates (in form of JSON files) could now be s
     [{
         "synopsis": "Replace this with the text to display on the index page",
         "functionality": "Replace this with tags (separated by comma) so that it could be filtered",
-        "description": "Replace this with a workflow desciption"
+        "description": "Replace this with a workflow description"
     },
     {
 `
+Refer to https://github.com/vmware/webcommander/blob/master/www/workflow/sample/upgrade-powershell.json for the sample format.
+7. Save the JSON file in www/workflow/ folder or any sub folder.
+
+# How to show it on the index page
+Once the JSON file is saved, click "Generate command definition" command on the index page. 
