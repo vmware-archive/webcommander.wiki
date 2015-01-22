@@ -8,7 +8,7 @@ So it's much more user friendly to provide a way to do this automatically.
 ## How to do so on workflow UI
 Simply to check the check box on top right corner. It's checked by default.
 
-**Please note that define variable commands will never be automatically disabled** because it's usually used to provide parameter values for other commands. Disabling it may cause unexpected results.
+**Please note that the command for defining global variables will never be automatically disabled** because it's usually used to provide parameter values for other commands. Disabling it may cause unexpected results.
 
 ## When shouldn't we do so?
 Obviously, the check box should not be checked when we need to run the workflow for more than one iterations.   
