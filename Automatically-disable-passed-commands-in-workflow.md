@@ -1,5 +1,5 @@
 ## Why do we want to do so?
-When a workflow suspends during execution, in order to resume running it, we have to disable all previously passed commands before clicking the run button again. 
+When a workflow suspends during execution, in order to resume running it, we have to disable all previously passed commands before clicking the run button again. Otherwise, those commands will be executed one more time which is not likely what we want in most cases.
 
 Although disabling an individual command is as easy as clicking the right most button on the command bar, it could be an annoying job especially when the workflow contains many commands.
 
