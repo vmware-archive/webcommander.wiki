@@ -29,6 +29,13 @@ __variable1__=XPath expression
 serverAddress=(//VmHost/Property[@Name='Name'])[1]
 ```
 The only difference between this and the previous method is the usage of XPath expression, which could be used to retrieve the text of any XML element of the command output. For instance, (//VmHost/Property[@Name='Name'])[1] in the example refers to the first ESX host's name returned by command listVmHost.
+```
+<VmHosts>
+    <VmHost>
+       <Property Name="Name">10.111.16.43</Property>
+    ...
+</VmHosts>
+```
 
 Syntax of XPath expression could be found at http://www.w3schools.com/xpath/xpath_syntax.asp.
 
