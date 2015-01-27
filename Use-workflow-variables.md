@@ -22,3 +22,14 @@ The variable name could be any string. It's recommended to add prefix and suffix
 
 Please note that if a variable name is identical to a command parameter name, such as "serverAddress" in the example, it sets a default value for that parameter of all subsequent commands. And there is no need to explicitly input the variable name into those parameters.
 
+## Use "variableList" parameter of other commands
+When variable values need to be determined by the output of a command, they could be defined in the format below in the variableList parameter of that command:
+```
+__variable1__=XPath expression
+serverAddress=(//VmHost/Property[@Name='Name'])[1]
+```
+The only difference between this and the previous method is the usage of XPath expression, which could be used to retrieve the text of any XML element of the command output. For instance, (//VmHost/Property[@Name='Name'])[1] in the example refers to the first ESX host's name returned by command listVmHost.
+
+Syntax of XPath expression could be found at http://www.w3schools.com/xpath/xpath_syntax.asp.
+
+Please note that it's not supported to retrieve an attribute of XML element. 
