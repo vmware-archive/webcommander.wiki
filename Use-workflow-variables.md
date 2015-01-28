@@ -7,7 +7,7 @@ Besides, in certain cases, you may want to use the output of a former command as
 To address the two aforementioned requirements, there are two methods to define variables for a workflow.
 
 ## Use "Workflow > Define variables" command
-Unlike other general commands, this one and the command of "Workflow - Sleep" are only available and meaningful within a workflow. They are not provided as individual commands.
+Unlike other general commands, this one and the command of "Workflow - Sleep" are only available and meaningful within a workflow.
 
 In this command, variables are defined in the following format 
 ```
