@@ -40,3 +40,6 @@ The only difference between this and the previous method is the usage of XPath e
 Syntax of XPath expression could be found at http://www.w3schools.com/xpath/xpath_syntax.asp.
 
 Please note that it's not supported to retrieve an attribute of XML element. 
+
+![Workflow variables]
+(https://github.com/vmware/webcommander/blob/master/www/images/wiki/workflow-variable-xpath.png)
