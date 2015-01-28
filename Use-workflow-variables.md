@@ -32,7 +32,7 @@ The only difference between this and the previous method is the usage of XPath e
 ```
 <VmHosts>
     <VmHost>
-       <Property Name="Name">10.111.16.43</Property>
+       <Property Name="Name">x.x.x.x</Property>
     ...
 </VmHosts>
 ```
