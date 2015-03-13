@@ -43,3 +43,31 @@ Please note that it's not supported to retrieve an attribute of XML element.
 
 ![Workflow variables]
 (https://github.com/vmware/webcommander/blob/master/www/images/wiki/workflow-variable-xpath.png)
+
+## Use JSON variable
+
+When a command outputs information in JSON format, it could be saved in a JSON variable.
+
+To define a JSON variable, simply use the expression below:
+```
+varJSON=//stdOutput
+```
+The variable name must end with "JSON". "stdOutput" is the XML tag which includes the JSON string the command outputs.
+
+To refer to a specific value in the JSON variable, follow the instructions below:
+If the varJSON variable content is
+```
+{
+	"vm" : {
+		"name" : "myvm",
+		"ip" : "192.168.1.100",
+		"netmask" : "255.255.255.0",
+		"portgroup" : "vm network",
+		"cluster" : "mycluster"
+	}
+}
+```
+To refer to the VM IP, the expression is 
+```
+['varJSON']['vm']['ip']
+``` 
