@@ -12,3 +12,4 @@ Upgrade ESX
 
 1. run vmShutdown command to power off all VMs on the ESX
 2. run upgradeESX command
+![command execution](https://raw.githubusercontent.com/vmware/webcommander/master/www/images/wiki/upgrade_esx_3.png)
