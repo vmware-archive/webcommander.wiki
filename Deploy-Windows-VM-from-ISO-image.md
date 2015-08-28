@@ -10,3 +10,4 @@ Configure WebCommander
 Deploy Windows VM
 =================
 * Run deployWindowsVmSimple command
+![command execution](https://raw.githubusercontent.com/vmware/webcommander/master/www/images/wiki/makevm.png)
