@@ -5,9 +5,9 @@
 2. Add the bin path of MongoDB (such as c:\mongodb\bin if it's installed there) into Windows system variable "PATH".
 
 3. Create database and collection in MongoDB for WebCommander by running the commands below:
-`mongo.exe`
-`use webcmd`
-`db.createCollection("history")` 
+<pre>mongo.exe
+use webcmd
+db.createCollection("history")</pre> 
 
 # Install MongoDB Powershell module
 
