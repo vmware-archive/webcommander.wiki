@@ -1,6 +1,6 @@
 Configure WebCommander
 ======================
-* Download Build Floppy Image (BFI) from http://www.nu2.nu/download.php?sFile=bfi10.zip
+* Download Build Floppy Image (BFI) from http://severinterrier.free.fr/Boot/nu2files/bfi10.zip
 * Extract the zip file and copy bfi.exe to webcommander\bfi\
 * Create folder flp_image and iso_image under webcommander\bfi\
 * Set NFS share on the two folders as illustrated in the screenshot below
